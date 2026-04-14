@@ -1,0 +1,158 @@
+<DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Meghali ❤️</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    text-align: center;
+    color: white;
+
+    background:
+    linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+    url("background.jpg");
+
+    background-size: cover;
+    background-position: center;
+}
+
+/* Container */
+.container {
+    padding: 40px 15px;
+}
+
+/* Glowing title */
+h1 {
+    font-size: 28px;
+    text-shadow: 0 0 10px #fff, 0 0 20px #ff4b5c;
+}
+
+/* Subtitle */
+.subtitle {
+    font-size: 16px;
+    margin-top: 10px;
+}
+
+/* Profile image */
+.profile {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    border: 3px solid white;
+    margin-top: 20px;
+}
+
+/* Button */
+button {
+    margin-top: 20px;
+    padding: 10px 20px;
+    border-radius: 20px;
+    border: none;
+    background: white;
+    color: #ff4b5c;
+    font-size: 14px;
+}
+
+/* Message */
+.message {
+    margin-top: 20px;
+    font-size: 16px;
+    display: none;
+}
+
+/* Typing cursor */
+#typing::after {
+    content: "|";
+    animation: blink 1s infinite;
+}
+
+@keyframes blink {
+    0%,100% {opacity:1;}
+    50% {opacity:0;}
+}
+
+/* Sparkles */
+.sparkle {
+    position: absolute;
+    width: 5px;
+    height: 5px;
+    background: white;
+    animation: sparkle 2s linear infinite;
+}
+
+@keyframes sparkle {
+    0% {opacity:1;}
+    100% {opacity:0; transform: translateY(-50px);}
+}
+</style>
+</head>
+
+<body>
+
+<!-- 🎵 Background Music -->
+<audio autoplay loop>
+    <source src="song.mp3" type="audio/mpeg">
+</audio>
+
+<div class="container">
+
+<h1>🌼 ৰঙালী বিহুৰ আন্তৰিক শুভকামনাৰে মেঘা.... ❤️</h1>
+
+<div class="subtitle" id="typing"></div>
+
+<img src="image.jpeg" class="profile">
+
+<br>
+
+<button onclick="showMessage()">💌 জান ইয়াত ক্লিক কৰাচোন </button>
+
+<div class="message" id="message">
+    🌸 মৰমৰ জান। <br/>
+প্ৰথমে তোমালৈ আৰু মা-দেউতালৈ ৰঙালী বিহুৰ অলেখ শুভকামনা যাচিলোঁ। বহাগৰ এই নতুন বছৰৰ <br/>আৰম্ভণিতে, মই কেৱল এইটো ক’ব বিচাৰো যে তুমি মোৰ জীৱনৰ আটাইতকৈ গুৰুত্বপূৰ্ণ অংশ হৈ পৰিলা। <br/>তোমাৰ সৈতে পাৰ কৰা প্ৰতিটো মুহূৰ্ত মোৰ বাবে সকলোতকৈ বিশেষ- চিৰকাল। <br/>
+কিন্তু আজি মই মোৰ অন্তৰৰ পৰা কৈছো— মই সঁচাকৈয়ে দুখিত। মোৰ পৰা যি আঘাত পালা তাৰ বাবে মই সদায়ে ক্ষমাপ্রার্থী। <br/> মই কেতিয়াও তোমাক কষ্ট দিব বিচৰা নাছিলোঁ।
+এই বহাগত মই প্ৰতিশ্ৰুতি দিছোঁ যে মই ভাল হ’বলৈ চেষ্টা কৰিছোঁ, <br/> তোমাক বুজিবলৈ, যত্ন ল’বলৈ আৰু মৰমেৰে তোমাৰ কাষত থিয় দিবলৈ। <br/>মই বিচাৰো তুমি সদায় সুখী হোৱা, আৰু মোৰ লগত থাকোঁতে কেতিয়াও নিজকে অকলশৰীয়া অনুভৱ নকৰা।<br/>
+নতুন বছৰৰ দৰে আমাৰ সম্পৰ্কও নতুনকৈ আৰম্ভ হওক — অজস্ৰ মৰম, অধিক বুজাবুজি আৰু শক্তিশালী বান্ধোনেৰে।
+আকৌ এবাৰ, ৰঙালীৰ শুভকামনা প্ৰিয় ।❤️ 💕
+</div>
+
+</div>
+
+<script>
+// Typing Effect
+let text = "এখন ডিজিটেল চিঠিৰ সহায়ত এই বিশেষ দিনটোত মই তোমাক কিবা এটা ক'ব বিচাৰো....পঢ়িবা বুলি আশা কৰিছোঁ। 🌝";
+let i = 0;
+
+function typeWriter() {
+    if (i < text.length) {
+        document.getElementById("typing").innerHTML += text.charAt(i);
+        i++;
+        setTimeout(typeWriter, 50);
+    }
+}
+typeWriter();
+
+// Show message
+function showMessage() {
+    document.getElementById("message").style.display = "block";
+}
+
+// Sparkles effect
+setInterval(() => {
+    let s = document.createElement("div");
+    s.className = "sparkle";
+
+    s.style.left = Math.random() * window.innerWidth + "px";
+    s.style.top = Math.random() * window.innerHeight + "px";
+
+    document.body.appendChild(s);
+
+    setTimeout(() => s.remove(), 2000);
+}, 200);
+</script>
+
+</body>
+</html>
